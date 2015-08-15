@@ -16,7 +16,7 @@ Baker also integrates [[genxface.pl|What is Genxface.pl?]], a program for automa
 
 # Efficiency
 
-The first time it's used, baker construct the rules used to build the project in memory as it goes. When it's successful, it writes the rules out in a file named `baker.doh`. This file contains a JSON (javascript object notation) representation of the rules. The next time baker runs, it reads in the `baker.doh` file in each directory and uses it as a starting point to build the code.
+The first time it's used, baker construct the rules used to build the project in memory as it goes. When it's successful, it writes the rules out in a file named [[baker.doh|baker.doh Reference Page]]. This file contains a JSON (javascript object notation) representation of the rules. The next time baker runs, it reads in the `baker.doh` file in each directory and uses it as a starting point to build the code.
 
 # Baker as a Test Tool
 
