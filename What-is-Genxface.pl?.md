@@ -6,11 +6,11 @@
 
 |**Option**|**Description**|
 |----------|---------------|
--d|generate interface file per directory instead of per file
+-d|generate an interface file per directory instead of per file
 -e|exit on errors
 -h|help
--m|generate mock functions in filename_mock__.c for .c files
--o|subdirectory to write generated files to (default = .)
+-m|generate mock functions in *file***_mock__.c** for each `.c` file
+-o|sub-directory to write generated files to (default = .)
 -q|don't print warning messages on errors
 -v|verbose output
 -w|generate documentation web pages
