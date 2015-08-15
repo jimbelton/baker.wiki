@@ -12,7 +12,7 @@ By convention, baker outputs all object files corresponding to the source files 
 
 Unless there is a warning or an error, baker eats the outputs of the commands it runs. If a command fails in a way that baker can't resolve, the command's output is printed, followed by a succinct error message from baker. If you want to see what baker would do without having it actually build anything, you can run it with the `-n` (or `--noaction`) option. If you want more feedback on what baker is doing, you can run it with the `-v` (or `--verbose`) option.
 
-Baker also integrates **genxface.pl**, a program for automatically generating prototypes. If code includes a header file with the `-proto.h` extension, baker will use genxface.pl to generate or regenerate the prototypes automatically.
+Baker also integrates [[genxface.pl|What is Genxface.pl?]], a program for automatically generating prototypes. If code includes a header file with the `-proto.h` extension, baker will use genxface.pl to generate or regenerate the prototypes automatically.
 
 # Efficiency
 
